@@ -33,4 +33,5 @@
 
 ## Behavior Psychology
 
+* [The Lucifer Effect - Philip Zimbardo](https://ia902808.us.archive.org/0/items/TheLuciferEffectUnderstandingHowGoodPeopleTurnEvilISBN9781400064113/The%20Lucifer%20Effect%20-%20Understanding%20How%20Good%20People%20Turn%20Evil%20(ISBN-978-1-4000-6411-3).pdf)
 ## Psychiatry
